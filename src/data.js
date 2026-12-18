@@ -68,4 +68,11 @@ export const projects = [
     thumbnail: '/auction-management.png',
     github: 'https://github.com/makmarb12/Auction_Management_System',
   },
+  {
+    id: 9, name: 'Typica Coffee', icon: '☕', type: 'Coffee Preorder / Web Application',
+    description: 'A PHP and MySQL web application for browsing Ethiopian coffee products and placing preorders. It includes account registration, balance-based preorders, deposit requests with receipt uploads, withdrawals, and transaction history. Any estimated yield is market-dependent and not guaranteed.',
+    technologies: ['PHP', 'MySQL', 'HTML', 'CSS'],
+    thumbnail: '/typica-coffee-thumbnail.svg',
+    github: 'https://github.com/makmarb12/Typica-Coffee',
+  },
 ];
