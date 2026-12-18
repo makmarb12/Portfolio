@@ -54,4 +54,18 @@ export const projects = [
     technologies: ['Python', 'Jupyter Notebook', 'Data Preprocessing', 'Frontend', 'Backend'],
     note: 'Repository link can be added when available.',
   },
+  {
+    id: 7, name: 'ShopLink – E-commerce Marketplace', icon: '🛍️', type: 'E-commerce / Web Application',
+    description: 'A marketplace designed to connect buyers and sellers, with product browsing, shopping cart management, and purchasing.',
+    technologies: ['React', 'TypeScript', 'Laravel', 'PHP', 'MySQL'],
+    thumbnail: '/shoplink-thumbnail.svg',
+    github: 'https://github.com/makmarb12/E-commerce-System',
+  },
+  {
+    id: 8, name: 'Auction Management System', icon: '🔨', type: 'Auction / Web Application',
+    description: 'A web-based auction platform for bidder and seller accounts, auction listings, bidding, and administrator review and approval.',
+    technologies: ['React', 'Node.js', 'Express.js', 'MySQL', 'Socket.IO'],
+    thumbnail: '/auction-management.png',
+    github: 'https://github.com/makmarb12/Auction_Management_System',
+  },
 ];

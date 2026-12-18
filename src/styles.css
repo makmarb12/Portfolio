@@ -168,12 +168,13 @@ h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; line-height: 1.18; letter
 .project-card { position: relative; display: flex; flex-direction: column; height: 100%; min-height: 355px; overflow: hidden; padding: 24px; transition: transform .24s, border-color .24s, box-shadow .24s; }
 .project-card::before { position: absolute; top: 0; right: 24px; left: 24px; height: 1px; background: linear-gradient(90deg, transparent, var(--accent), transparent); opacity: .55; content: ''; }
 .project-card:hover { transform: translateY(-5px); border-color: color-mix(in srgb, var(--accent) 48%, var(--line)); box-shadow: 0 25px 70px rgba(0, 0, 0, .22); }
+.project-thumbnail { width: 100%; aspect-ratio: 16 / 9; margin-bottom: 18px; border: 1px solid var(--line); border-radius: 13px; object-fit: cover; }
 .project-top { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 21px; }
 .project-icon { width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 15px; background: color-mix(in srgb, var(--accent) 9%, var(--panel2)); font-size: 1.4rem; }
 .project-type { color: var(--accent); font-size: .68rem; font-weight: 700; letter-spacing: .08em; text-align: right; text-transform: uppercase; }
 .project-card h3 { margin: 0 0 10px; font-size: 1.24rem; }
 .project-description { margin: 0 0 17px; color: var(--muted); font-size: .9rem; }
-.project-footer { display: flex; align-items: flex-end; min-height: 44px; margin-top: auto; padding-top: 16px; }
+.project-footer { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 10px 18px; min-height: 44px; margin-top: auto; padding-top: 16px; }
 .project-note { color: var(--muted); font-size: .82rem; }
 .empty-state { color: var(--muted); }
 
