@@ -4,6 +4,7 @@
   text-rendering: optimizeLegibility;
   font-weight: 400;
   scroll-behavior: smooth;
+  scroll-padding-top: 76px;
 }
 
 * { box-sizing: border-box; }
@@ -25,7 +26,7 @@ button { font: inherit; }
   --on-accent: #09172a;
   --shadow: 0 22px 65px rgba(0, 0, 0, .28);
   min-height: 100vh;
-  overflow: hidden;
+  overflow: clip;
   color: var(--text);
   background:
     radial-gradient(ellipse at 12% 0%, rgba(42, 91, 164, .22), transparent 34rem),
@@ -211,6 +212,7 @@ h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; line-height: 1.18; letter
 }
 
 @media (max-width: 760px) {
+  :root { scroll-padding-top: 68px; }
   .container { width: min(100% - 36px, 600px); }
   .nav-inner { min-height: 68px; }
   .menu-toggle { display: grid; margin-left: auto; }

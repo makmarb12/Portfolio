@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { Navigate, Route, Routes } from 'react-router-dom';
+import { useEffect, useState } from 'react';
+import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import AboutPage from './pages/AboutPage';
 import ContactPage from './pages/ContactPage';
@@ -11,6 +11,11 @@ import { profile } from './data';
 
 export default function App() {
   const [theme, setTheme] = useState('dark');
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo({ top: 0 });
+  }, [pathname]);
 
   return <div className={`app ${theme}`}>
     <Navbar theme={theme} onToggleTheme={() => setTheme(theme === 'dark' ? 'light' : 'dark')} />
