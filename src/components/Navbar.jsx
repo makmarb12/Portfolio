@@ -16,7 +16,7 @@ export default function Navbar({ theme, onToggleTheme }) {
   const [open, setOpen] = useState(false);
   return <header className="navbar">
     <div className="container nav-inner">
-      <NavLink className="brand" to="/">M.M<span>.</span>Bitew</NavLink>
+      <NavLink className="brand" to="/">M<span>.</span>Maru</NavLink>
       <button className="menu-toggle icon-button" aria-label="Toggle navigation" onClick={() => setOpen(!open)}>
         {open ? <X size={20} /> : <Menu size={20} />}
       </button>
