@@ -22,8 +22,8 @@ export const projects = [
     id: 1, name: 'Ethiopian Medical AI', icon: '🩺', type: 'Artificial Intelligence',
     description: 'An artificial intelligence project developed with a Python backend and a React frontend. The project explores applying AI to a medical context.',
     technologies: ['Python', 'FastAPI', 'React'],
-    note: 'Project details available on request.',
-  },
+    github :'https://github.com/makmarb12/Ethiopian-Medical-AI',
+  },  
   {
     id: 2, name: 'House Rental Application', icon: '🏠', type: 'Android Application',
     description: 'An Android mobile application project built using Java and SQLite.',
